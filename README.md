@@ -4,6 +4,8 @@
 
 A voice pack for [Spoken](https://github.com/rusty-key/spoken-wow), by SpeakStone. Voices similar to the in-game characters. Unofficial; not affiliated with Blizzard Entertainment.
 
+Free voiceover for World of Warcraft (retail): quests, NPC gossip, books and lore read aloud in game. [SpeakStone website](https://speakstone.beanw.co.uk)
+
 ## What is in this pack
 
 - Books, letters and plaques from every expansion: 1,070 books, 2,877 pages
